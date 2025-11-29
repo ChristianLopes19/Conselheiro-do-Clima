@@ -1,0 +1,95 @@
+/* Configuração básica para todos os elementos */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo do corpo da página */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5; /* Um cinza bem claro para o fundo */
+    color: #333;
+    
+    /* Centraliza o container principal na tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Estilo do nosso "card" principal */
+.weather-container {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #2c3e50; /* Um azul escuro */
+    margin-bottom: 10px;
+}
+
+p {
+    color: #7f8c8d; /* Um cinza para o texto de instrução */
+    margin-bottom: 25px;
+}
+
+/* Estilo do grupo que segura o input e o botão */
+.input-group {
+    display: flex;
+    gap: 10px; /* Espaço entre o input e o botão */
+    margin-bottom: 25px;
+}
+
+/* Estilo da caixa de texto */
+input[type="text"] {
+    flex-grow: 1; /* Faz o input ocupar o espaço disponível */
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #bdc3c7; /* Borda cinza clara */
+    border-radius: 8px;
+    transition: border-color 0.3s;
+}
+
+/* Muda a cor da borda quando o input está em foco */
+input[type="text"]:focus {
+    outline: none;
+    border-color: #3498db; /* Azul */
+}
+
+/* Estilo do botão */
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #3498db; /* Azul */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Escurece o botão quando o mouse passa por cima */
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Estilo da área de resultado */
+#recomendacao {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50; /* Mesma cor do título */
+    min-height: 50px; /* Altura mínima para não "pular" a tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ecf0f1; /* Fundo sutil para destacar a resposta */
+    border-radius: 8px;
+    padding: 15px;
+}
